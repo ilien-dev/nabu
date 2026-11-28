@@ -140,6 +140,10 @@ for (const [name, files, extra] of kinds) {
     const cfg = JSON.parse(fs.readFileSync(path.join(dir, 'release-please-config.json'), 'utf8')).packages['.'];
     check(`${name}: release-please creates a draft with its tag`, cfg.draft === true && cfg['force-tag-creation'] === true, JSON.stringify(cfg));
     const yml = fs.readFileSync(releaseYml, 'utf8');
+    // GitHub works out whether a PR can merge seconds after its last push; merging sooner fails.
+    const waitAt = yml.indexOf('"$mergeable" = MERGEABLE');
+    check(`${name}: the release PR is merged only once GitHub says it can be, and retried`,
+      waitAt > -1 && waitAt < yml.indexOf('gh pr merge') && /for attempt in [^\n]+\n[^\n]*gh pr merge/.test(yml), yml.slice(yml.indexOf('Merge the release'), yml.indexOf('merged=true')));
     const publish = yml.slice(yml.indexOf('\n  publish:'));
     check(`${name}: a publish job makes the draft public and latest`, /gh release edit "\$TAG" .*--draft=false --latest/.test(publish), publish.slice(0, 400));
     const needs = (publish.match(/needs: \[(.+)\]/) || [])[1] || '';
