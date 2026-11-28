@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/ilien-dev/nabu/compare/v0.4.0...v0.4.1) (2026-11-28)
+
+
+### Bug Fixes
+
+* merge the release pull request once github says it can ([#19](https://github.com/ilien-dev/nabu/issues/19)) ([84d9f4b](https://github.com/ilien-dev/nabu/commit/84d9f4b02b1718dd393d547374a1866b71d005cd))
+
 ## [0.4.0](https://github.com/ilien-dev/nabu/compare/v0.3.1...v0.4.0) (2026-11-20)
 
 
