@@ -5,10 +5,10 @@
   "description": "Gets a GitHub repository ready for outside contributors, or audits one against a single standard: protected default branch, typed branch names, CONTRIBUTING.md, a short PR format, an agent contribution skill and automatic releases with release-please. Scripts do the work, for any language.",
   "author": {
     "name": "jjimenezc",
-    "url": "https://github.com/ilien-dev"
+    "url": "https://github.com/illien-dev"
   },
-  "homepage": "https://github.com/ilien-dev/nabu",
-  "repository": "https://github.com/ilien-dev/nabu",
+  "homepage": "https://github.com/illien-dev/nabu",
+  "repository": "https://github.com/illien-dev/nabu",
   "license": "MIT",
   "keywords": [
     "open-source",

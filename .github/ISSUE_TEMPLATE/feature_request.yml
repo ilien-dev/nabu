@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         One idea per issue. Nabu gets a GitHub repository ready for outside contributors, or audits one, against a single standard checked by scripts. Ideas outside that purpose will be declined.
-        Search the [issues](https://github.com/ilien-dev/nabu/issues?q=is%3Aissue) and [pull requests](https://github.com/ilien-dev/nabu/pulls?q=is%3Apr) first.
+        Search the [issues](https://github.com/illien-dev/nabu/issues?q=is%3Aissue) and [pull requests](https://github.com/illien-dev/nabu/pulls?q=is%3Apr) first.
   - type: textarea
     id: problem
     attributes:
