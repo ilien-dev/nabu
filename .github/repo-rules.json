@@ -1,6 +1,6 @@
 {
   "name": "Nabu",
-  "repo": "ilien-dev/nabu",
+  "repo": "illien-dev/nabu",
   "defaultBranch": "main",
   "purpose": "gets a GitHub repository ready for outside contributors, or audits one, against a single standard checked by scripts.",
   "shipped": [

@@ -10,7 +10,7 @@
 <p align="center"><b>Turn a project that sits on GitHub into one people can contribute to.</b></p>
 
 <p align="center">
-  <a href="https://github.com/ilien-dev/nabu/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/ilien-dev/nabu?style=flat-square"></a>
+  <a href="https://github.com/illien-dev/nabu/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/illien-dev/nabu?style=flat-square"></a>
   <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-blue?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-blue?style=flat-square">
 </p>
@@ -69,7 +69,7 @@ reading of a prompt, so every repository ends up identical.
 In Claude Code:
 
 ```text
-/plugin install nabu --marketplace ilien-dev/nabu
+/plugin install nabu --marketplace illien-dev/nabu
 ```
 
 Then run `/nabu:setup` in the repository, or ask your agent to "get this repo ready for

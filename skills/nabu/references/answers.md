@@ -7,7 +7,7 @@ if you set them.
 ```json
 {
   "name": "Eco",
-  "repo": "ilien-dev/eco",
+  "repo": "illien-dev/eco",
   "defaultBranch": "main",
   "purpose": "finds the words people search for and puts them where search engines read them.",
   "shipped": ["skills/**", "shared/**", ".claude-plugin/**"],
